@@ -1,4 +1,4 @@
-# Void Anvil
+# Factions mod for Tidefall SMP
 
 ## Setup
 
