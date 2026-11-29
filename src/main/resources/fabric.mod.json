@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "void-anvil",
+	"version": "${version}",
+	"name": "Factions Abilities",
+	"description": "Implements a faction based resource system for Tidefall smp",
+	"authors": [
+		"Tsunami"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/void-anvil/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.factions.VoidAnvil"
+		],
+		"client": [
+			"com.example.factions.client.VoidAnvilClient"
+		]
+	},
+	"mixins": [
+		"void-anvil.mixins.json",
+		{
+			"config": "void-anvil.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
